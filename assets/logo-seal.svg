@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="96" stroke="#432918" stroke-width="1.5" fill="#f3ece4"></circle>
+  <circle cx="100" cy="100" r="86" stroke="#432918" stroke-width="0.5" fill="none" opacity="0.4"></circle>
+  
+  <g stroke="#432918" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(100 64)">
+    <path d="M0 0 v44"></path>
+    <path d="M0 8 C -10 6, -16 10, -14 18"></path>
+    <path d="M0 16 C 10 14, 16 18, 14 26"></path>
+    <path d="M0 24 C -8 24, -12 28, -10 34"></path>
+  </g>
+  <text x="100" y="148" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="300" font-size="36" fill="#432918">PaJoKa</text>
+  <text x="100" y="168" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="600" font-size="8" letter-spacing="4" fill="#432918">EST · 2019 · GT</text>
+</svg>

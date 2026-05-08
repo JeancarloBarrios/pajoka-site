@@ -1,0 +1,351 @@
+/* =========================================================
+   PaJoKa — Colors & Type
+   A Guatemalan artisanal skincare brand. Earthy, botanical,
+   warm, and multigenerational. Rooted in tradition.
+   ========================================================= */
+
+/* ---------- Fonts ---------- */
+/* Display — a warm editorial serif with high-low contrast that
+   reads as "herbolaria artesanal" / apothecary. */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
+/* Body — a humanist sans with warmth. Pairs with a serif display. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+/* Accent / handwritten — signature feel for the founder's story,
+   labels, and small flourishes. */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap');
+/* Mono — for small print, batch numbers, ingredient codes. */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+:root {
+  /* =========================================================
+     COLOR — Core palette (page 2 of colores1.0.pdf — PRIORITY)
+     ========================================================= */
+  /* These are the SOUL of the brand — soft, botanical, dusty. */
+  --pjk-sky:     #bdc9d7; /* Dusty botanical sky — water, morning */
+  --pjk-olive:   #7e8424; /* Deep olive / matcha — hoja, leaf */
+  --pjk-honey:   #f5d38b; /* Honey cream — cera, miel de abeja */
+  --pjk-rose:    #ebb7b0; /* Soft rosa — pétalo, skin */
+  --pjk-lime:    #f8f9e3; /* Pale limón cream — a quiet yellow-green */
+
+  /* =========================================================
+     COLOR — Neutrals (page 1)
+     ========================================================= */
+  --pjk-white:   #ffffff;
+  --pjk-cream:   #f3ece4; /* Warm off-white — paper, linen */
+  --pjk-cacao:   #432918; /* Deep chocolate — the brand's ink */
+  --pjk-black:   #000000;
+
+  /* =========================================================
+     COLOR — Extended neutrals (derived, gentle tints)
+     ========================================================= */
+  --pjk-cream-2: #ebe2d5; /* Slightly deeper linen */
+  --pjk-cream-3: #d9cdbc; /* Kraft paper */
+  --pjk-cacao-2: #6b4a33; /* Mid cacao — body text on cream */
+  --pjk-cacao-3: #8b6a50; /* Soft cacao — secondary text */
+  --pjk-cacao-4: #b69a82; /* Faded cacao — tertiary / meta */
+
+  /* =========================================================
+     SEMANTIC — Foreground
+     ========================================================= */
+  --fg-1: var(--pjk-cacao);     /* Primary ink */
+  --fg-2: var(--pjk-cacao-2);   /* Body */
+  --fg-3: var(--pjk-cacao-3);   /* Secondary / captions */
+  --fg-4: var(--pjk-cacao-4);   /* Tertiary / meta */
+  --fg-inverse: var(--pjk-cream);
+
+  /* =========================================================
+     SEMANTIC — Backgrounds
+     ========================================================= */
+  --bg-1: var(--pjk-cream);     /* Default page — warm linen */
+  --bg-2: var(--pjk-white);     /* Cards / surfaces */
+  --bg-3: var(--pjk-cream-2);   /* Recessed / alt sections */
+  --bg-4: var(--pjk-cream-3);   /* Deep surface */
+  --bg-dark: var(--pjk-cacao);  /* Inverted sections */
+
+  /* =========================================================
+     SEMANTIC — Accents (rotated per section, ingredient, product)
+     ========================================================= */
+  --accent-botanical: var(--pjk-olive);
+  --accent-petal:     var(--pjk-rose);
+  --accent-honey:     var(--pjk-honey);
+  --accent-sky:       var(--pjk-sky);
+  --accent-lime:      var(--pjk-lime);
+
+  /* =========================================================
+     SEMANTIC — State
+     ========================================================= */
+  --success: #7e8424;           /* olive */
+  --warning: #c9892f;           /* burnt honey */
+  --danger:  #a85040;           /* terracotta — warmer than red */
+  --info:    #6b8196;           /* deeper sky */
+
+  /* =========================================================
+     BORDER / LINE
+     ========================================================= */
+  --line-1: rgba(67, 41, 24, 0.12); /* hairline on cream */
+  --line-2: rgba(67, 41, 24, 0.22); /* standard border */
+  --line-3: rgba(67, 41, 24, 0.45); /* emphasized */
+  --line-ink: var(--pjk-cacao);     /* editorial stroke */
+
+  /* =========================================================
+     RADIUS — Soft, hand-made. Never sharp. Never too "techy".
+     ========================================================= */
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+  --r-organic: 62% 38% 48% 52% / 55% 45% 55% 45%; /* blob / seed */
+
+  /* =========================================================
+     SHADOW — Subtle, warm, low. No harsh drops.
+     ========================================================= */
+  --shadow-xs: 0 1px 1px rgba(67, 41, 24, 0.04);
+  --shadow-sm: 0 1px 2px rgba(67, 41, 24, 0.06), 0 1px 1px rgba(67, 41, 24, 0.04);
+  --shadow-md: 0 6px 16px -6px rgba(67, 41, 24, 0.12), 0 2px 4px rgba(67, 41, 24, 0.05);
+  --shadow-lg: 0 20px 40px -12px rgba(67, 41, 24, 0.18), 0 6px 12px -6px rgba(67, 41, 24, 0.08);
+  --shadow-inset: inset 0 1px 2px rgba(67, 41, 24, 0.08);
+
+  /* =========================================================
+     SPACING — 4pt scale
+     ========================================================= */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+  --sp-10: 128px;
+
+  /* =========================================================
+     TYPE — Families
+     ========================================================= */
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-body:    "Nunito Sans", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --font-script:  "Caveat", "Brush Script MT", cursive;
+  --font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* =========================================================
+     TYPE — Weights
+     ========================================================= */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* =========================================================
+     TYPE — Scale (semantic roles)
+     ========================================================= */
+  --t-hero: clamp(56px, 7vw, 112px);
+  --t-h1:   clamp(40px, 5vw, 72px);
+  --t-h2:   clamp(30px, 3.6vw, 48px);
+  --t-h3:   28px;
+  --t-h4:   22px;
+  --t-h5:   18px;
+  --t-eyebrow: 12px;
+  --t-body-lg: 19px;
+  --t-body: 16px;
+  --t-body-sm: 14px;
+  --t-caption: 13px;
+  --t-micro: 11px;
+
+  /* =========================================================
+     TYPE — Tracking
+     ========================================================= */
+  --tr-tight:   -0.02em;
+  --tr-normal:  0;
+  --tr-wide:    0.08em;
+  --tr-wider:   0.16em;
+  --tr-widest:  0.28em;
+
+  /* =========================================================
+     MOTION
+     ========================================================= */
+  --ease-soft:   cubic-bezier(0.22, 0.61, 0.36, 1);    /* botanical unfold */
+  --ease-petal:  cubic-bezier(0.34, 1.56, 0.64, 1);    /* gentle bounce */
+  --ease-still:  cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:    180ms;
+  --dur-base:    320ms;
+  --dur-slow:    600ms;
+
+  /* =========================================================
+     LAYOUT
+     ========================================================= */
+  --container: 1200px;
+  --container-narrow: 780px;
+  --container-wide: 1440px;
+}
+
+/* =========================================================
+   SEMANTIC TYPE ROLES — use these directly
+   ========================================================= */
+
+html, body {
+  font-family: var(--font-body);
+  color: var(--fg-1);
+  background: var(--bg-1);
+  font-size: var(--t-body);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
+
+.pjk-hero {
+  font-family: var(--font-display);
+  font-weight: var(--fw-light);
+  font-size: var(--t-hero);
+  line-height: 0.98;
+  letter-spacing: var(--tr-tight);
+  color: var(--fg-1);
+  text-wrap: balance;
+}
+
+h1, .pjk-h1 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-light);
+  font-size: var(--t-h1);
+  line-height: 1.02;
+  letter-spacing: var(--tr-tight);
+  color: var(--fg-1);
+  text-wrap: balance;
+  margin: 0;
+}
+
+h2, .pjk-h2 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-h2);
+  line-height: 1.08;
+  letter-spacing: var(--tr-tight);
+  color: var(--fg-1);
+  text-wrap: balance;
+  margin: 0;
+}
+
+h3, .pjk-h3 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-h3);
+  line-height: 1.2;
+  color: var(--fg-1);
+  margin: 0;
+}
+
+h4, .pjk-h4 {
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+  font-size: var(--t-h4);
+  line-height: 1.3;
+  color: var(--fg-1);
+  margin: 0;
+}
+
+h5, .pjk-h5 {
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+  font-size: var(--t-h5);
+  line-height: 1.35;
+  color: var(--fg-1);
+  margin: 0;
+}
+
+.pjk-eyebrow {
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+  font-size: var(--t-eyebrow);
+  letter-spacing: var(--tr-widest);
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.pjk-script {
+  font-family: var(--font-script);
+  font-weight: var(--fw-regular);
+  color: var(--fg-2);
+  line-height: 1;
+}
+
+.pjk-lede {
+  font-family: var(--font-display);
+  font-weight: var(--fw-light);
+  font-style: italic;
+  font-size: var(--t-body-lg);
+  line-height: 1.5;
+  color: var(--fg-2);
+}
+
+p, .pjk-body {
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-body);
+  line-height: 1.6;
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.pjk-caption {
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-caption);
+  line-height: 1.45;
+  color: var(--fg-3);
+}
+
+.pjk-meta, code.pjk-meta {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-micro);
+  letter-spacing: var(--tr-wide);
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: var(--fg-1);
+  background: var(--bg-3);
+  border-radius: var(--r-xs);
+}
+code { padding: 1px 5px; }
+
+/* =========================================================
+   RESPONSIVE — Direction C
+   Pairs with class hooks added in direction-c.jsx so the
+   inline-styled grids degrade cleanly on tablet and mobile.
+   ========================================================= */
+
+/* Tablet — 4-col / 6-col grids halve their columns */
+@media (max-width: 1024px) {
+  .pjk-c-grid-4 { grid-template-columns: repeat(2, 1fr) !important; }
+  .pjk-c-grid-6 { grid-template-columns: repeat(3, 1fr) !important; }
+  .pjk-c-grid-4 > * { border-right: none !important; border-bottom: 1px solid rgba(67,41,24,0.12) !important; }
+  .pjk-c-grid-6 > * { border-right: none !important; border-bottom: 1px solid rgba(67,41,24,0.08) !important; }
+}
+
+/* Mobile — collapse all multi-column grids to a single stack */
+@media (max-width: 760px) {
+  .pjk-c-nav-links { display: none !important; }
+  .pjk-c-chapter-ribbon { display: none !important; }
+  .pjk-c-cols-2 { column-count: 1 !important; }
+
+  .pjk-c-grid-2cols,
+  .pjk-c-grid-1-11,
+  .pjk-c-grid-products,
+  .pjk-c-grid-4,
+  .pjk-c-grid-6,
+  .pjk-c-grid-footer,
+  .pjk-c-grid-value {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+}
